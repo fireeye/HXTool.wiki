@@ -10,3 +10,4 @@ Task Profiles provide a way for an analyst to post-process Bulk Acquisition data
 ## Configuration
 
 ### File Writer
+[[task-profile-file.PNG]]
