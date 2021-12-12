@@ -29,3 +29,7 @@ Task Profiles can be found under the HXTool main menu, under Acquisitions. Once 
 * Click Submit and your profile will show in the list and will now be ready to use with Bulk Acquisitions
 
 [[task-profile-ipsender.PNG]]
+
+### Mongo
+* Give your profile a name
+* The module has no configuration options as it leverages the Mongo database configuration in ```conf.json```
