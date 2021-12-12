@@ -3,4 +3,4 @@ Bulk Acquisitions are an Endpoint Security (HX) API only feature that allows an 
 
 ## Utilizing Bulk Acquisitions
 From the HXTool main menu, select Acquisitions and then choose Bulk Acquisitions from the sub-menu. Click New Bulk Acquisition and you should see the following dialog:
-
+[[new-bulk-acquisition.PNG]]
