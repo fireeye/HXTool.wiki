@@ -15,6 +15,7 @@ Task Profiles can be found under the HXTool main menu, under Acquisitions. Once 
 * Give your profile a name
 * Enter the fully qualified path to a file (extension doesn't matter), this is where there data will be written to. The user that HXTool is running under must have permission to write to the file and to the directory that the file is in.
 * Leave the Event mode as-is (per-event)
+* Click Submit and your profile will show in the list and will now be ready to use with Bulk Acquisitions
 
 [[task-profile-file.PNG]]
 
@@ -25,7 +26,6 @@ Task Profiles can be found under the HXTool main menu, under Acquisitions. Once 
 * Enter the port on which that listener/receiver is listening on
 * Leave the Event mode as-is (per-event)
 * On the receiving side, the listener should be configured to receive/ingest JSON formatted data, one object per line, i.e. each object will be followed by a new line.
+* Click Submit and your profile will show in the list and will now be ready to use with Bulk Acquisitions
 
 [[task-profile-ipsender.PNG]]
-
-Click Submit and your profile will show in the list and will now be ready to use with Bulk Acquisitions
