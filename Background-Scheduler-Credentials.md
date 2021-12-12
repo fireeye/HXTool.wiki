@@ -3,6 +3,8 @@ The HXTool scheduler requires a set of Endpoint Security (HX) API credentials fo
 
 ## Configuring Background Credentials
 From the HXTool dashboard, select the Admin menu, then select the HXTool Settings sub-menu. You should then see a dialog where you can enter the credentials. Once you've entered the credentials, click Set.
+[[background-scheduler-credentials-set.PNG]]
 
 ## Removing Background Credentials
 From the HXTool dashboard, select the Admin menu, then select the HXTool Settings sub-menu. Once you see the credential dialog, click Unset.
+[[background-scheduler-credentials-unset.PNG]]
